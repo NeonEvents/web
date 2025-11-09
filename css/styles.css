@@ -1,0 +1,126 @@
+/* --- GENERAL --- */
+body {
+    background-color: #0a0014;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.neon-text {
+    color: #ff33cc;
+}
+
+.neon-glow {
+    color: #ff33cc;
+    text-shadow: 0 0 10px #ff33cc, 0 0 20px #ff33cc, 0 0 40px #ff33cc;
+}
+
+.btn-fuchsia {
+    background-color: #ff33cc;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.btn-fuchsia:hover {
+    background-color: #ff66e5;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff33cc;
+}
+
+.border-fuchsia {
+    border-color: #ff33cc !important;
+}
+
+/* --- BIENVENIDA --- */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(135deg, #0a0014, #1a0028, #220033, #1a0028);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    text-align: center;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* --- LOGIN --- */
+.login-overlay {
+    position: fixed;
+    inset: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(10, 0, 30, 0.92);
+    z-index: 20;
+}
+
+.login-content {
+    background-color: #1a0028;
+    border-radius: 15px;
+    box-shadow: 0 0 25px #ff33cc88;
+    padding: 2.5rem;
+    width: 90%;
+    max-width: 420px;
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.8s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.95); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* --- EVENTOS --- */
+.event-section {
+    background: linear-gradient(135deg, #0a0014, #1a0028, #220033, #1a0028);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color: white;
+}
+
+.card {
+    background-color: #120021;
+    border: 1px solid #ff33cc33;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 20px #ff33cc55;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* --- FOOTER --- */
+.footer {
+    background-color: #0a0014;
+    border-top: 1px solid #ff33cc55;
+    margin-top: auto;
+    color: #e6dff5;
+}
+
+.social-icon {
+    color: #ff33cc;
+    font-size: 1.6rem;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    color: white;
+    transform: scale(1.2);
+    text-shadow: 0 0 10px #ff33cc;
+}
